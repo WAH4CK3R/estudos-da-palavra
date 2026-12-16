@@ -1,0 +1,367 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Estudos da Palavra</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="inicio">
+        <h1>Estudos da Palavra</h1>
+        <p>Conhecendo as Escrituras, fortalecendo a fé.</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#estudos">Estudos Bíblicos</a>
+        <a href="#reflexoes">Reflexões</a>
+        <a href="#oracoes">Orações</a>
+        <a href="#versiculo">Versículo do dia</a>
+        <a href="#biblioteca">Biblioteca Bíblica</a>    
+    </nav>
+
+    <main>
+        
+        <section class="busca">
+
+            <h2>Encontre um conteúdo</h2>
+
+            <p>Pesquise estudos, reflexões e orações.</p>
+
+            <input
+                type="text"
+                id="campoBusca"
+                placeholder="Digite o que deseja encontrar..."
+                onkeydown="if(event.key === 'Enter') buscarConteudo()">
+
+            <button onclick="buscarConteudo()">
+                Pesquisar
+            </button>
+
+            <div id="resultadoBusca"></div>
+
+        </section>
+
+
+        <section class="destaque">
+
+            <p class="subtitulo">UM CAMINHO DE CONHECIMENTO E FÉ</p>
+
+            <h2>Conhecer a Palavra é fortalecer a caminhada.</h2>
+
+            <p>
+                Descubra ensinamentos, estudos e reflexões
+                que nos aproximam das Escrituras Sagradas.
+            </p>
+
+            <a href="#estudos" class="botao">
+                Começar a estudar
+            </a>
+
+        </section>
+
+        <section class="boas-vindas">
+            <h2>Bem-vindo!</h2>
+
+            <p>
+                Este espaço foi criado para compartilhar
+                estudos bíblicos, reflexões e ensinamentos
+                das Escrituras Sagradas.
+            </p>
+
+            <p>
+                Nosso propósito é aprender, refletir
+                e crescer no conhecimento da Palavra de Deus.
+            </p>
+        </section>
+
+
+        <section id="versiculo" class="versiculo">
+
+            <p class="subtitulo">ALIMENTO PARA A ALMA</p>
+
+            <h2>Versículo do dia</h2>
+
+            <blockquote id="texto-versiculo">
+                "Lâmpada para os meus pés é tua palavra
+                e luz para o meu caminho."
+            </blockquote>
+
+            <p class="referencia" id="referencia-versiculo">
+                Salmos 119:105
+            </p>
+
+        </section>
+
+        <section id="estudos" class="biblioteca">
+
+            <p class="subtitulo">APRENDENDO COM AS ESCRITURAS</p>
+
+            <h2>Estudos Bíblicos</h2>
+
+            <p>
+                Conheça histórias, personagens e ensinamentos
+                que fortalecem nossa fé e nossa caminhada com Deus.
+            </p>
+
+            <div class="grade-estudos">
+
+                <article class="cartao-estudo">
+                    <img src="imagens/davi-golias.jpg" alt="Davi diante de Golias">
+                    <h3>A história de Davi</h3>
+
+                   <p>
+                        Conheça a trajetória de um homem que,
+                        mesmo diante dos desafios, aprendeu a confiar em Deus.
+                    </p>
+
+                    <a class="botao-estudo" href="estudos/davi.html">
+                        Ler estudo completo
+                    </a>
+                </article>
+
+                <article class="cartao-estudo">
+                    <img src="imagens/jose-egito.jpg" alt="José no Egito" class="imagem-jose">
+                    <h3>A história de José</h3>
+
+                    <p>
+                        Uma história de fé, perseverança e confiança
+                        nos planos de Deus, mesmo nos momentos difíceis.
+                    </p>
+
+                    <a class="botao-estudo" href="estudos/jose.html">
+                        Ler estudo completo
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+        
+        <section id="reflexoes" class="reflexoes">
+
+            <p class="subtitulo">MOMENTOS COM DEUS</p>
+
+            <h2>Reflexões Bíblicas</h2>
+
+            <p>
+                Palavras de fé e ensinamentos das Escrituras
+                para fortalecer nossa caminhada com Deus.
+            </p>
+
+            <article class="cartao-reflexao">
+
+                <h3>Confie no Senhor</h3>
+
+                <p><strong>Provérbios 3:5</strong></p>
+
+                <blockquote>
+                    "Confia no Senhor de todo o teu coração
+                    e não te estribes no teu próprio entendimento."
+                </blockquote>
+
+                <p>
+                    Nem sempre conseguimos compreender os caminhos
+                    da vida. Mas podemos descansar na certeza de que
+                    Deus conhece cada detalhe da nossa caminhada.
+                </p>
+
+                <a class="botao-estudo" href="reflexoes/confiar-em-deus.html">
+                    Ler reflexão completa
+                </a>
+
+            </article>
+
+            <article class="cartao-reflexao">
+
+                <h3>A força da esperança</h3>
+                
+                <p><strong>Isaías 40:31</strong></p>
+
+                <blockquote>
+                    "Os que esperam no Senhor renovarão as suas forças."
+                </blockquote>
+
+                <p>
+                    Mesmo quando os dias são difíceis, a esperança
+                    em Deus nos ajuda a continuar caminhando.
+                </p>
+
+                <a class="botao-estudo" href="reflexoes/forca-da-esperanca.html">
+                    Ler reflexão completa
+                </a>
+
+            </article>
+
+        </section>
+
+        <section id="oracoes" class="oracoes">
+
+            <p class="subtitulo">NOSSO MOMENTO DE FÉ</p>
+
+            <h2>Orações</h2>
+
+            <p>
+                Momentos de comunhão com Deus, palavras de gratidão,
+                fé e esperança para nossa caminhada.
+            </p>
+
+            <div class="grade-oracoes">
+
+                <article class="cartao-oracao">
+
+                    <h3>Oração de Gratidão</h3>
+
+                    <p>
+                        Senhor, obrigado pelo dom da vida, pelo cuidado
+                        diário e por todas as bênçãos, até mesmo aquelas
+                        que muitas vezes não conseguimos perceber.
+                    </p>
+
+                    <p><strong>Salmos 107:1</strong></p>
+
+                    <a class="botao-estudo" href="oracoes/oracao-gratidao.html">
+                        Ler oração completa
+                    </a>
+
+                </article>
+
+                <article class="cartao-oracao">
+
+                    <h3>Oração por Sabedoria</h3>
+
+                    <p>
+                        Pai, guia meus pensamentos e minhas decisões.
+                        Dá-me sabedoria para escolher os caminhos
+                        corretos e coragem para seguir a Tua vontade.
+                    </p>
+
+                    <p><strong>Tiago 1:5</strong></p>
+
+                    <a class="botao-estudo" href="oracoes/oracao-sabedoria.html">
+                        Ler oração completa
+                    </a>
+
+                </article>
+
+                <article class="cartao-oracao">
+
+                    <h3>Oração nos Momentos Difíceis</h3>
+
+                    <p>
+                        Senhor, fortalece meu coração diante das
+                        dificuldades. Que minha fé seja maior que
+                        meus medos e que eu nunca perca a esperança.
+                    </p>
+
+                    <p><strong>Salmos 46:1</strong></p>
+
+                    <a class="botao-estudo" href="oracoes/oracao-momentos-dificeis.html">
+                        Ler oração completa
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="biblioteca" class="biblioteca">
+
+            <p class="subtitulo">EXPLORE AS ESCRITURAS</p>
+
+            <h2>Biblioteca Bíblica</h2>
+
+            <p>
+                Encontre estudos, personagens e ensinamentos
+                para aprofundar seu conhecimento da Palavra.
+            </p>
+
+            <div class="grade-estudos">
+
+                <article class="cartao-estudo">
+                    <img src="imagens/antigo-testamento.jpg" alt="Antigo Testamento">
+                    <h3>Antigo Testamento</h3>
+                    <p>
+                        Conheça a história da criação, os patriarcas,
+                        os profetas e a aliança de Deus com seu povo.
+                    </p>
+                </article>
+
+                <article class="cartao-estudo">
+                    <img src="imagens/novo-testamento.jpg" alt="Novo Testamento">
+                    <h3>Novo Testamento</h3>
+                    <p>
+                        Estude a vida de Jesus, seus ensinamentos,
+                        os apóstolos e o nascimento da Igreja.
+                    </p>
+                </article>
+
+                
+                <article class="cartao-estudo">
+                    <img src="imagens/personagens-biblicos.jpg" alt="Personagens Bíblicos">
+                    <h3>Personagens Bíblicos</h3>
+
+                    <p>
+                        Conheça a história de homens e mulheres
+                        que marcaram as Escrituras.
+                    </p>
+
+                    <a class="botao-estudo" href="estudos/davi.html">
+                        Conhecer o estudo de Davi
+                    </a>
+                    
+                    <a class="botao-estudo" href="estudos/jose.html">
+                        Conhecer o estudo de José
+                    </a>
+
+                </article>
+
+                <article class="cartao-estudo">
+                    <img src="imagens/temas-ensinamentos.jpg" alt="Temas e Ensinamentos Bíblicos">
+                    <h3>Temas e Ensinamentos</h3>
+                    <p>
+                        Explore assuntos como fé, perdão, oração,
+                        obediência, esperança e amor.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    
+    <footer class="rodape">
+
+        <h3>Estudos da Palavra</h3>
+
+        <p>
+            Fé, conhecimento e reflexão.
+        </p>
+
+        <div class="linha-rodape"></div>
+
+        <p class="mensagem-rodape">
+            Que a Palavra de Deus ilumine seus caminhos.
+        </p>
+
+        <p class="direitos-rodape">
+            © 2026 Estudos da Palavra. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

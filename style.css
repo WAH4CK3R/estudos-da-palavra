@@ -1,0 +1,935 @@
+
+/* Configuração geral da página */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #eee2c8;
+    color: #493522;
+    font-family: Georgia, serif;
+}
+
+
+/* CABEÇALHO DO SITE */
+
+header {
+    background-color: #4b3023;
+    color: #f5e8c8;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 3px solid #b89b6a;
+}
+
+/* TÍTULO PRINCIPAL */
+
+header h1 {
+    font-size: 42px;
+    color: #f5e8c8;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+/* SUBTÍTULO DO CABEÇALHO */
+
+header p {
+    font-size: 18px;
+    color: #e4bd78;
+    margin-top: 0;
+    letter-spacing: 0.5px;
+}
+
+/* CABEÇALHO EM CELULARES */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+}
+
+/* Conteúdo da página */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Seções */
+section {
+    background-color: #f8f0df;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #d3bd91;
+    border-radius: 8px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #795438;
+}
+
+/* Menu de navegação */
+nav {
+    background-color: #795438;
+    text-align: center;
+    padding: 18px 10px;
+}
+
+
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    background-color: #4d321e;
+    padding: 18px 10px;
+    text-align: center;
+    border-top: 2px solid #b89b6a;
+    border-bottom: 2px solid #b89b6a;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    display: inline-block;
+    color: #fff0d0;
+    text-decoration: none;
+    margin: 5px 12px;
+    padding: 8px 5px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+
+nav a:hover {
+    color: #e4bd78;
+    text-decoration: underline;
+    transform: translateY(-2px);
+}
+
+/* MENU EM CELULARES */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+        padding: 10px;
+    }
+
+}
+
+
+
+/* RODAPÉ DO SITE */
+
+.rodape {
+    background-color: #4b3023;
+    color: #f5e8c8;
+    text-align: center;
+    padding: 18px 15px;
+    border-top: 2px solid #b89b6a;
+}
+
+/* TÍTULO DO RODAPÉ */
+
+.rodape h3 {
+    color: #e4bd78;
+    font-size: 19px;
+    margin: 0 0 5px;
+}
+
+/* TEXTOS DO RODAPÉ */
+
+.rodape p {
+    line-height: 1.5;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* LINHA DECORATIVA */
+
+.linha-rodape {
+    width: 60px;
+    height: 1px;
+    background-color: #b89b6a;
+    margin: 10px auto;
+}
+
+/* DIREITOS AUTORAIS */
+
+.direitos-rodape {
+    color: #d8bd91;
+    font-size: 11px !important;
+    margin-top: 8px !important;
+}
+
+/* ÁREA PRINCIPAL DE DESTAQUE */
+
+.destaque {
+    background: linear-gradient(
+        135deg,
+        #4b3023,
+        #795438,
+        #5c3d2b
+    );
+
+    color: #f5e8c8;
+    text-align: center;
+    padding: 75px 30px;
+    border-radius: 10px;
+    margin: 35px auto;
+    border: 1px solid #b89b6a;
+}
+
+/* PEQUENO TEXTO SUPERIOR */
+
+.destaque .subtitulo {
+    color: #e4bd78;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.destaque h2 {
+    color: #f5e8c8;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+/* TEXTO DESCRITIVO */
+
+.destaque p {
+    line-height: 1.8;
+    font-size: 17px;
+    max-width: 700px;
+    margin: 15px auto 25px;
+}
+
+/* BOTÃO DE DESTAQUE */
+
+.destaque .botao {
+    display: inline-block;
+    background-color: #c49a55;
+    color: #3d291c;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.destaque .botao:hover {
+    background-color: #e4bd78;
+    transform: translateY(-3px);
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .destaque {
+        padding: 45px 20px;
+        margin: 20px 10px;
+    }
+
+    .destaque h2 {
+        font-size: 27px;
+    }
+
+    .destaque p {
+        font-size: 15px;
+    }
+}
+
+.subtitulo {
+    color: #b58a53;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Botão de acesso aos estudos */
+.botao {
+    display: inline-block;
+    background-color: #c49a5a;
+    color: #352417;
+    padding: 13px 25px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #e2c58d;
+}
+
+/* DESTAQUE DO VERSÍCULO DO DIA */
+
+.versiculo {
+    text-align: center;
+    background: linear-gradient(145deg, #f5ead8, #e6d5b5, #f5ead8);
+    padding: 45px 30px;
+    border: 1px solid #c5ad83;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(70, 45, 25, 0.12);
+}
+
+/* TÍTULO DO VERSÍCULO */
+
+.versiculo h2 {
+    color: #795438;
+    margin-bottom: 25px;
+}
+
+/* TEXTO BÍBLICO */
+
+/* ORNAMENTO DA SEÇÃO VERSÍCULO */
+.versiculo blockquote::before {
+    content: "❦";
+    display: block;
+    color: #a47a4e;
+    font-size: 34px;
+    line-height: 1;
+    margin-bottom: 18px;
+}
+
+.versiculo blockquote {
+    max-width: 700px;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.8;
+    color: #493522;
+    margin: 20px auto;
+    padding: 20px;
+    border-left: 4px solid #a47a4e;
+    border-right: 4px solid #a47a4e;
+}
+
+/* REFERÊNCIA BÍBLICA */
+
+.referencia {
+    color: #946b36;
+    font-weight: bold;
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .versiculo {
+        padding: 30px 18px;
+    }
+
+    .versiculo blockquote {
+        font-size: 19px;
+        padding: 15px;
+    }
+
+    .versiculo h2 {
+        font-size: 23px;
+    }
+
+}
+
+/* Biblioteca bíblica */
+.biblioteca {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.biblioteca h2 {
+    font-size: 30px;
+}
+
+/* ORGANIZAÇÃO DOS CARTÕES DA BIBLIOTECA */
+
+.grade-estudos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .grade-estudos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CARTÕES DE ESTUDOS BÍBLICOS */
+
+.cartao-estudo {
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #f0e2c8
+    );
+
+    border: 1px solid #c5ad83;
+    border-radius: 12px;
+    padding: 28px;
+
+    text-align: left;
+
+    box-shadow: 0 4px 12px rgba(70, 45, 25, 0.10);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.cartao-estudo:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 8px 18px rgba(70, 45, 25, 0.18);
+}
+
+/* TÍTULOS DOS CARTÕES */
+
+.cartao-estudo h3 {
+    color: #795438;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* TEXTOS DOS CARTÕES */
+
+.cartao-estudo p {
+    color: #493522;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+
+    .grade-estudos {
+        grid-template-columns: 1fr;
+    }
+}
+
+.botao-estudo {
+    display: inline-block;
+    background-color: #795438;
+    color: #fff8e9;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 12px;
+    transition: background-color 0.3s;
+}
+
+.botao-estudo:hover {
+    background-color: #a47a4e;
+}
+
+.estudo-completo {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: #f8f0df;
+    border: 1px solid #d3bd91;
+    border-radius: 8px;
+}
+
+.estudo-completo h2 {
+    color: #795438;
+    font-size: 30px;
+}
+
+.estudo-completo h3 {
+    color: #795438;
+    margin-top: 30px;
+}
+
+.estudo-completo p,
+.estudo-completo li {
+    line-height: 1.8;
+}
+
+.estudo-completo li {
+    margin-bottom: 8px;
+}
+
+.estudo-completo blockquote {
+    border-left: 4px solid #a47a4e;
+    padding-left: 18px;
+    font-style: italic;
+    color: #795438;
+}
+
+.imagem-estudo {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 8px;
+    border: 3px solid #d3bd91;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* SEÇÃO DE REFLEXÕES */
+
+.reflexoes {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+/* CARTÕES DE REFLEXÕES */
+
+.cartao-reflexao {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #f0e2c8
+    );
+
+    border: 1px solid #c5ad83;
+    border-left: 5px solid #a47a4e;
+    border-radius: 10px;
+
+    text-align: left;
+
+    box-shadow: 0 4px 12px rgba(70, 45, 25, 0.10);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.cartao-reflexao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(70, 45, 25, 0.16);
+}
+
+/* TÍTULOS DAS REFLEXÕES */
+
+.cartao-reflexao h3 {
+    color: #795438;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+/* TEXTOS DAS REFLEXÕES */
+
+.cartao-reflexao p {
+    color: #493522;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* VERSÍCULOS NAS REFLEXÕES */
+
+.cartao-reflexao blockquote {
+    border-left: 4px solid #a47a4e;
+    padding: 12px 18px;
+    margin: 20px 0;
+
+    background-color: #eee1c9;
+
+    color: #795438;
+    font-style: italic;
+    line-height: 1.8;
+    border-radius: 4px;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .cartao-reflexao {
+        padding: 22px;
+        margin: 20px auto;
+    }
+
+    .cartao-reflexao h3 {
+        font-size: 21px;
+    }
+
+    .cartao-reflexao p {
+        font-size: 15px;
+    }
+}
+
+
+/* SEÇÃO DE ORAÇÕES */
+
+.oracoes {
+    padding: 60px 24px;
+    text-align: center;
+    background-color: #f5ead8;
+}
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+.grade-oracoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+    align-items: stretch;
+}
+
+/* CARTÕES DE ORAÇÃO */
+
+.cartao-oracao {
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #f0e2c8
+    );
+
+    padding: 28px;
+
+    border: 1px solid #c5ad83;
+    border-top: 4px solid #a47a4e;
+    border-radius: 10px;
+
+    text-align: left;
+
+    box-shadow: 0 4px 12px rgba(70, 45, 25, 0.10);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.cartao-oracao:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 8px 18px rgba(70, 45, 25, 0.18);
+}
+
+/* TÍTULOS DAS ORAÇÕES */
+
+.cartao-oracao h3 {
+    color: #795438;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+/* TEXTOS DAS ORAÇÕES */
+
+.cartao-oracao p {
+    color: #493522;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* ADAPTAÇÃO PARA TABLETS E CELULARES */
+
+@media (max-width: 700px) {
+
+    .grade-oracoes {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao-oracao {
+        padding: 24px;
+    }
+
+    .cartao-oracao h3 {
+        font-size: 20px;
+    }
+
+    .cartao-oracao p {
+        font-size: 15px;
+    }
+}
+
+/* CAMPO DE BUSCA */
+
+.busca {
+    padding: 45px 24px;
+    text-align: center;
+    background-color: #eee1cd;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px;
+    border: 1px solid #b99b76;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.busca button {
+    padding: 13px 22px;
+    background-color: #795438;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.busca button:hover {
+    background-color: #a47a4e;
+}
+
+#resultadoBusca {
+    margin-top: 20px;
+    line-height: 2;
+}
+
+/* ÁREA DE PESQUISA */
+
+.busca {
+    background-color: #efe3c8;
+    padding: 35px;
+    margin: 40px auto;
+    max-width: 800px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #b89b6a;
+}
+
+.busca h2 {
+    color: #5c3d25;
+    margin-bottom: 10px;
+}
+
+.busca p {
+    color: #765638;
+    margin-bottom: 20px;
+}
+
+.busca input {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #a88b60;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #fffaf0;
+}
+
+.busca button {
+    padding: 12px 20px;
+    background-color: #704c2d;
+    color: #fffaf0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.busca button:hover {
+    background-color: #4d321e;
+}
+
+#resultadoBusca {
+    margin-top: 20px;
+    color: #5c3d25;
+}
+
+#resultadoBusca a {
+    color: #704c2d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#resultadoBusca a:hover {
+    text-decoration: underline;
+}
+
+/* PESQUISA EM CELULARES */
+
+@media (max-width: 600px) {
+
+    .busca {
+        padding: 25px 15px;
+        margin: 25px 10px;
+    }
+
+    .busca input {
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 12px;
+    }
+
+    .busca button {
+        width: 100%;
+    }
+}
+
+/* APRESENTAÇÃO DOS RESULTADOS */
+
+#resultadoBusca {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#resultadoBusca p {
+    margin: 0;
+}
+
+#resultadoBusca a {
+    display: block;
+    background-color: #f8f0df;
+    border: 1px solid #c5ad83;
+    padding: 14px;
+    border-radius: 8px;
+    color: #704c2d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#resultadoBusca a:hover {
+    background-color: #e5d3b2;
+    transform: translateY(-2px);
+}
+
+/* ROLAGEM SUAVE DO SITE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ESPAÇO PARA O MENU FIXO */
+
+section {
+    scroll-margin-top: 100px;
+}
+
+/* AJUSTE PARA CELULARES */
+
+
+@media (max-width: 600px) {
+
+    section {
+        scroll-margin-top: 305px;
+    }
+
+}
+
+/* SEÇÃO DE BOAS-VINDAS */
+
+.boas-vindas {
+    text-align: center;
+    padding: 50px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #f8f0df,
+        #e8d6b5
+    );
+
+    border: 1px solid #b89b6a;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(70, 45, 25, 0.08);
+}
+
+/* TÍTULO DA SEÇÃO */
+
+.boas-vindas h2 {
+    color: #795438;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* TEXTOS DA SEÇÃO */
+
+.boas-vindas p {
+    color: #493522;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .boas-vindas {
+        padding: 30px 20px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 25px;
+    }
+
+    .boas-vindas p {
+        font-size: 15px;
+    }
+}
+
+/* ORGANIZAÇÃO DOS BOTÕES DOS ESTUDOS */
+
+.cartao-estudo .botao-estudo {
+    display: block;
+    width: fit-content;
+    margin-top: 15px;
+}
+
+/* ESPAÇAMENTO ENTRE OS BOTÕES */
+
+.cartao-estudo .botao-estudo + .botao-estudo {
+    margin-top: 10px;
+}
+
+/* IMAGENS DOS CARTÕES DE ESTUDOS */
+
+.cartao-estudo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    border: 2px solid #c5ad83;
+}
+
+/* AJUSTE DO ENQUADRAMENTO DA IMAGEM DE JOSÉ */
+
+.imagem-jose {
+    object-position: center top;
+}
+
+/* IMAGENS DA BIBLIOTECA BÍBLICA */
+
+#biblioteca .cartao-estudo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    border: 2px solid #c5ad83;
+}
+
