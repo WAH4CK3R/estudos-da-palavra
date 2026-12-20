@@ -4,10 +4,15 @@ body {
     margin: 0;
     padding: 0;
     background-color: #eee2c8;
+    background-image: url("imagens/fundo-biblia.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
     color: #493522;
     font-family: Georgia, serif;
 }
-
 
 /* CABEÇALHO DO SITE */
 
@@ -63,7 +68,7 @@ main {
 
 /* Seções */
 section {
-    background-color: #f8f0df;
+    background-color: transparent;
     padding: 25px;
     margin-bottom: 20px;
     border: 1px solid #d3bd91;
@@ -837,21 +842,14 @@ section {
 
 }
 
-/* SEÇÃO DE BOAS-VINDAS */
+    /* SEÇÃO DE BOAS-VINDAS */
 
 .boas-vindas {
     text-align: center;
     padding: 50px 30px;
-
-    background: linear-gradient(
-        135deg,
-        #f8f0df,
-        #e8d6b5
-    );
-
+    background: rgba(248, 240, 223, 0.30) !important;
     border: 1px solid #b89b6a;
     border-radius: 12px;
-
     box-shadow: 0 4px 12px rgba(70, 45, 25, 0.08);
 }
 
