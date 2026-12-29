@@ -1,14 +1,19 @@
 
 /* Configuração geral da página */
+/* FUNDO DO SITE - COMPUTADOR */
+
 body {
     margin: 0;
     padding: 0;
+
     background-color: #eee2c8;
     background-image: url("imagens/fundo-biblia.jpg");
-    background-size: cover;
-    background-position: center;
-    background-attachment: scroll;
+
+    background-size: 100% auto;
+    background-position: center top;
+    background-attachment: fixed;
     background-repeat: no-repeat;
+
     color: #493522;
     font-family: Georgia, serif;
 }
@@ -587,7 +592,6 @@ nav a:hover {
     }
 }
 
-
 /* SEÇÃO DE ORAÇÕES */
 
 .oracoes {
@@ -937,15 +941,18 @@ section {
     border: 2px solid #c5ad83;
 }
 
-/* Ajuste do fundo para celulares */
+/* FUNDO DO SITE - CELULAR */
+
 @media (max-width: 768px) {
+
     body {
         background-size: 100% auto;
         background-position: center top;
-        background-attachment: scroll;
+        background-attachment: fixed;
         background-repeat: repeat-y;
     }
 }
+
 /* BOTÃO DO MENU */
 
 .menu-toggle {
