@@ -1369,22 +1369,6 @@ function exibirVersiculoDoDia() {
 
 exibirVersiculoDoDia();
 
-// MENU RESPONSIVO
-
-const botaoMenu = document.getElementById("menuToggle");
-
-const linksMenu = document.getElementById("linksMenu");
-
-botaoMenu.addEventListener("click", function() {
-
-    linksMenu.classList.toggle("aberto");
-
-    const aberto = linksMenu.classList.contains("aberto");
-
-    botaoMenu.setAttribute("aria-expanded", String(aberto));
-
-});
-
 // FECHAR MENU AO CLICAR EM UM LINK
 
 linksMenu.querySelectorAll("a").forEach(function(link) {
