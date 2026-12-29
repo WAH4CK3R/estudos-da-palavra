@@ -1,4 +1,3 @@
-
 function removerAcentos(texto) {
     return texto
         .normalize("NFD")
