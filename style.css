@@ -1,5 +1,4 @@
 
-/* Configuração geral da página */
 /* FUNDO DO SITE - COMPUTADOR */
 
 body {
@@ -9,8 +8,8 @@ body {
     background-color: #eee2c8;
     background-image: url("imagens/fundo-biblia.jpg");
 
-    background-size: 100% auto;
-    background-position: center top;
+    background-size: auto 100vh;
+    background-position: center center;
     background-attachment: fixed;
     background-repeat: no-repeat;
 
